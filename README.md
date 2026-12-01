@@ -22,7 +22,7 @@ const lakshya = {
   handle:     "Lakshya0104",
   pronouns:   "she/her",
   base:       "Chennai, IN",
-  degree:     "B.Tech CSE (Cybersecurity) @ Amrita Vishwa Vidyapeetham",  // CGPA 8.08
+  degree:     "B.Tech CSE (Cybersecurity) @ Amrita Vishwa Vidyapeetham"
   role:       ["Systems Builder", "Security Engineer-in-training", "Hackathon Team Lead"],
   obsessions: ["distributed consensus", "race conditions", "P2P networks", "AI agents", "sustainable compute"],
   status:     "OPEN_TO { internships, research, collabs }",
@@ -33,7 +33,7 @@ I'm a cybersecurity undergrad who got hooked on the hard part of software: **mak
 
 My path runs through **security, networking and cloud.** At **Titan Company** I worked inside an enterprise networking team, configuring routers, switches and VLANs and supporting Azure cloud administration. At **Carapace Inc.** I shipped a production corporate website end-to-end, along with a geospatial visualization layer and a role-based auth portal, built from requirements I gathered from non-technical stakeholders myself.
 
-Outside class I lead **Team VOID**, a cross-functional crew that has competed in 10+ hackathons. I own the technical direction and deliver the final pitch. I'm also an **AI Mentor at Neuronix**, helping peers get hands-on with applied ML. As **Vice President of the Cognizance Club** and of **Anandhamayi House**, I run operations and events.
+Outside class I lead **Team VOID**, a cross-functional crew that has competed in 10+ hackathons. I own the technical direction and deliver the final pitch. 
 
 Right now I'm deep in two things: **Zero Gravity**, a serverless AI-collaborative IDE, and **Neeru AI**, faculty-mentored research on recovering freshwater from data-centre waste heat. If it's distributed, adversarial or a little bit impossible, I'm interested.
 
