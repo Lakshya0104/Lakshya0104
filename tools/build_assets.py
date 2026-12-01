@@ -72,7 +72,7 @@ def header(name, title, sub):
     (OUT / f"h_{name}.svg").write_text(svg(1200, 62, b))
 for n, t, s in [("about", "about me", "01 · whoami"), ("projects", "things i've built", "02 · ls ~/projects"),
                 ("wins", "hall of fame", "03 · cat wins.log"), ("stack", "toolkit", "04 · which --all"),
-                ("stats", "activity", "05 · git log --stat"), ("connect", "say hi", "06 · ping lakshya")]:
+                ("stats", "by the numbers", "05 · wc -l ~/impact"), ("connect", "say hi", "06 · ping lakshya")]:
     header(n, t, s)
 
 # ---------- project cards ----------
@@ -137,6 +137,25 @@ for i, (rank, ev, sub) in enumerate(WINS):
           f'<text x="{cx+104}" y="{cy+20}" class="p" font-weight="500" font-size="19" fill="{CREAM}">{esc(ev)}</text>'
           f'<text x="{cx+104}" y="{cy+40}" class="m" font-size="12.5" fill="{MUTED}">{esc(sub)}</text>')
 (OUT / "wins.svg").write_text(svg(w, h, b))
+
+# ---------- impact numbers ----------
+NUMS = [("6", "hackathon honours", "1st, 2nd ×2, 3rd, top 8, SIH nominee"),
+        ("10+", "hackathons led", "as Team VOID lead + pitcher"),
+        ("2", "industry internships", "Titan Company · Carapace Inc."),
+        ("15", "public projects", "web, ML, quantum, hardware"),
+        ("16,825", "node road graph", "RescueRoute live routing"),
+        ("4", "Indian languages", "spoken by the Auralis cane")]
+w, h = 1200, 52 + 2 * 118 + 16
+b = window(2, 2, w - 4, h - 4, "impact.json")
+for i, (n, label, sub) in enumerate(NUMS):
+    cx = 28 + (i % 3) * 386; cy = 56 + (i // 3) * 118
+    col = [ROSE, PEACH, LILAC][i % 3]
+    b += (f'<rect x="{cx}" y="{cy}" width="370" height="104" rx="12" fill="{BG2}" stroke="{LINE}" stroke-width="2"/>'
+          f'<rect x="{cx}" y="{cy+18}" width="4" height="68" fill="{col}"/>'
+          f'<text x="{cx+24}" y="{cy+50}" class="p" font-weight="700" font-size="38" fill="{col}">{esc(n)}</text>'
+          f'<text x="{cx+24}" y="{cy+74}" class="p" font-weight="500" font-size="18" fill="{CREAM}">{esc(label)}</text>'
+          f'<text x="{cx+24}" y="{cy+93}" class="m" font-size="12" fill="{MUTED}">{esc(sub)}</text>')
+(OUT / "impact.svg").write_text(svg(w, h, b))
 
 # ---------- footer ----------
 fb = (f'<rect width="1200" height="70" rx="14" fill="url(#bg)"/>' + sparkle(470, 34, 3, ROSE, 0) + sparkle(726, 34, 3, PEACH, 1) +

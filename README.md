@@ -74,16 +74,37 @@ also: <a href="https://github.com/Lakshya0104/ForenSight">ForenSight</a> (Linux 
 <br/>
 <img src="./assets/h_stats.svg" width="100%"/>
 
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Lakshya0104&show_icons=true&count_private=true&include_all_commits=true&bg_color=1d1222&title_color=f0a6bc&text_color=fbeff2&icon_color=f7cdb5&border_color=3a2742&border_radius=14"/>
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Lakshya0104&layout=compact&bg_color=1d1222&title_color=f0a6bc&text_color=fbeff2&border_color=3a2742&border_radius=14"/>
-</p>
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=Lakshya0104&background=1d1222&border=3a2742&ring=f0a6bc&fire=f7cdb5&currStreakNum=fbeff2&sideNums=fbeff2&currStreakLabel=f0a6bc&sideLabels=c6a4d6&dates=a88ea6&stroke=3a2742&border_radius=14"/>
-</p>
-<p align="center">
-  <img width="96%" src="https://github-readme-activity-graph.vercel.app/graph?username=Lakshya0104&bg_color=1d1222&color=f0a6bc&line=f7cdb5&point=ffd3dd&area=true&area_color=c6a4d6&hide_border=true&title_color=f0a6bc&radius=14"/>
-</p>
+<p align="center"><img src="./assets/impact.svg" width="100%"/></p>
+
+<table>
+<tr>
+<td width="33%" valign="top">
+
+**What I'm good at**
+- Concurrency-safe backend design
+- Networking (TCP/IP, routing, VLANs)
+- Shipping full-stack MVPs fast
+- Pitching to judges and stakeholders
+
+</td>
+<td width="33%" valign="top">
+
+**Looking for**
+- Software / security engineering internships
+- Cloud and infrastructure roles
+- Research collaborations in sustainable compute
+
+</td>
+<td width="33%" valign="top">
+
+**Fastest way to evaluate me**
+- [SeatRelay](https://github.com/Lakshya0104/SeatRelay): system design
+- [VOID-NAV](https://github.com/Lakshya0104/VOID-NAV): networking + simulation
+- [NeeruAI](https://github.com/Lakshya0104/NeeruAI): research depth
+
+</td>
+</tr>
+</table>
 
 <br/>
 <img src="./assets/h_connect.svg" width="100%"/>
