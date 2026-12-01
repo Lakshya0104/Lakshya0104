@@ -1,122 +1,155 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=220&section=header&text=Lakshya%20Sasikumar&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Cybersecurity%20%E2%80%A2%20Distributed%20Systems%20%E2%80%A2%20AI%20Builder&descAlignY=58&descSize=18" width="100%"/>
+  <img src="./assets/banner.svg" width="100%" alt="Lakshya Sasikumar"/>
 </p>
 
 <p align="center">
-  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=900&color=A78BFA&center=true&vCenter=true&width=720&lines=B.Tech+CSE+(Cybersecurity)+%40+Amrita+Chennai;Shipping+P2P%2C+cloud+%26+AI-native+systems+%E2%9A%A1;Team+Lead+%40+Team+VOID+%E2%80%94+10%2B+hackathons+%F0%9F%8F%86;Turning+data-centre+waste+heat+into+water+%F0%9F%92%A7" alt="Typing SVG"/></a>
+  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Share+Tech+Mono&size=22&duration=2800&pause=700&color=00F0FF&center=true&vCenter=true&width=820&lines=%3E+initializing+neural+link...;%3E+cybersecurity+undergrad+%2F%2F+systems+architect;%3E+P2P+%C2%B7+cloud+%C2%B7+AI-native+tooling;%3E+team+lead+%40+VOID+%2F%2F+10%2B+hackathons;%3E+turning+server+heat+into+clean+water" alt="typing"/></a>
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/lakshya-sasikumar-7bb659342/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-  <a href="mailto:lakshyasasikumar06@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-  <img src="https://img.shields.io/badge/Chennai,_India-1e1b4b?style=for-the-badge&logo=googlemaps&logoColor=white"/>
-  <img src="https://komarev.com/ghpvc/?username=Lakshya0104&style=for-the-badge&color=7c3aed&label=VIEWS"/>
+  <a href="https://www.linkedin.com/in/lakshya-sasikumar-7bb659342/"><img src="https://img.shields.io/badge/LINKEDIN-0d0221?style=for-the-badge&logo=linkedin&logoColor=00f0ff&labelColor=0d0221&color=0d0221"/></a>
+  <a href="mailto:lakshyasasikumar06@gmail.com"><img src="https://img.shields.io/badge/TRANSMIT-0d0221?style=for-the-badge&logo=protonmail&logoColor=ff2bd6"/></a>
+  <img src="https://img.shields.io/badge/LOC-CHENNAI%2C_IN-0d0221?style=for-the-badge&logo=googlemaps&logoColor=b026ff"/>
+  <img src="https://komarev.com/ghpvc/?username=Lakshya0104&style=for-the-badge&color=ff2bd6&label=NODE+HITS"/>
 </p>
 
----
+<br/>
+
+<img src="./assets/about.svg" width="100%"/>
+
+```ts
+const lakshya = {
+  handle:     "Lakshya0104",
+  pronouns:   "she/her",
+  base:       "Chennai, IN",
+  degree:     "B.Tech CSE (Cybersecurity) @ Amrita Vishwa Vidyapeetham",  // CGPA 8.08
+  role:       ["Systems Builder", "Security Engineer-in-training", "Hackathon Team Lead"],
+  obsessions: ["distributed consensus", "race conditions", "P2P networks", "AI agents", "sustainable compute"],
+  status:     "OPEN_TO { internships, research, collabs }",
+};
+```
+
+I'm a cybersecurity undergrad who got hooked on the hard part of software: **making systems stay correct when everything happens at once.** Two buyers claiming the same seat in the same millisecond. Five developers and five different AI models editing one codebase with no server in the middle. A water-quality log that has to stay honest even if someone wants it not to. Those are the problems I go looking for.
+
+My path runs through **security, networking and cloud.** At **Titan Company** I worked inside an enterprise networking team, configuring routers, switches and VLANs and supporting Azure cloud administration. At **Carapace Inc.** I shipped a production corporate website end-to-end, along with a geospatial visualization layer and a role-based auth portal, built from requirements I gathered from non-technical stakeholders myself.
+
+Outside class I lead **Team VOID**, a cross-functional crew that has competed in 10+ hackathons. I own the technical direction and deliver the final pitch. I'm also an **AI Mentor at Neuronix**, helping peers get hands-on with applied ML. As **Vice President of the Cognizance Club** and of **Anandhamayi House**, I run operations and events.
+
+Right now I'm deep in two things: **Zero Gravity**, a serverless AI-collaborative IDE, and **Neeru AI**, faculty-mentored research on recovering freshwater from data-centre waste heat. If it's distributed, adversarial or a little bit impossible, I'm interested.
+
+<br/>
+
+<img src="./assets/projects.svg" width="100%"/>
 
 <table>
 <tr>
-<td width="58%" valign="top">
+<td width="50%" valign="top">
 
-### 👨‍💻 About me
+**`[01]` ZERO GRAVITY // 0G**<br/>
+<sub><code>Rust</code> <code>Tauri</code> <code>React</code> <code>libp2p</code></sub>
 
-I'm a **Computer Science (Cybersecurity)** undergrad at **Amrita Vishwa Vidyapeetham, Chennai** who likes building systems that have to be *correct under pressure*: race-free ticket transfers, serverless P2P collaboration, tamper-evident ledgers.
-
-- 🔭 Building **Zero Gravity**, a P2P AI coding workspace in Rust + libp2p
-- 🌱 Researching **waste-heat-driven membrane distillation** for Indian data centres
-- 🧑‍🏫 **AI Mentor** @ Neuronix · **VP** @ Cognizance Club
-- 💼 Ex-intern @ **Titan Company** (Networking & Azure) · **Carapace Inc.** (Web Dev)
-- 🤝 Open to **internships, research and hackathon collabs**
+A **peer-to-peer collaborative coding workspace** where every developer brings a different AI model, and there is **no central server**.
+- Semantic changelog and write-interception layer that keeps every model aware of teammates' live edits
+- When two edits collide, the losing write is re-evaluated against the latest project state
+- **Bring-Your-Own-Model:** cloud and local LLMs share one continuous context
 
 </td>
-<td width="42%" valign="top">
+<td width="50%" valign="top">
 
-### 🏆 Hackathon wins
+**`[02]` [SEATRELAY](https://github.com/Lakshya0104/SeatRelay)**<br/>
+<sub><code>React</code> <code>TypeScript</code> <code>Node</code> <code>SQLite</code> <code>Docker</code> <code>AWS</code></sub>
 
-| | |
-|:--|:--|
-| 🥇 | **1st** · Terminal Verse Ideathon, DELTA |
-| 🥈 | **2nd / 300+** · GfG System Siege 24h |
-| 🥈 | **2nd** · Amrita Cyber Nation (ACN '25) |
-| 🥉 | **3rd / 103 teams** · MSTC Blockchain × Newrro |
-| 🏅 | **Top 8 / 160** · CMR National Projects |
-| 🇮🇳 | **SIH 2026** official nominee |
+A **face-value bus-ticket resale platform** that recovers fares travellers currently lose entirely.
+- **Single-buyer guarantee** via guarded conditional writes: one berth, exactly one winner
+- Transfer **state machine** with timeouts, rejections and cutoff expiry
+- **Escrow engine** for atomic T+0 multi-party settlement
+- Deployed on EC2 behind CloudFront, with the architecture defined in CloudFormation
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+**`[03]` [NEERU AI](https://github.com/Lakshya0104/NeeruAI)** · <sub>research ongoing</sub><br/>
+<sub><code>Three.js</code> <code>Physics sim</code> <code>Hardware + Software</code></sub>
+
+Indian data centres lose **3–5 million litres of freshwater a day** to cooling. Neeru closes that loop.
+- Direct-to-chip liquid cooling, plus membrane distillation driven by 40–52 °C server waste heat, recovers **92.5%** of blowdown
+- **Hash-chained ledger** for tamper-evident water-quality audits
+- Real-time **3D digital twin** driven by live weather and Alibaba GPU cluster traces
+
+</td>
+<td width="50%" valign="top">
+
+**`[04]` MORE FROM THE LAB**
+
+- **[ForenSight](https://github.com/Lakshya0104/ForenSight)** · `Python` · forensics tooling
+- **[CampusAI](https://github.com/Lakshya0104/CampusAI)** · `JavaScript` · AI for campus life
+- **[Tantrox](https://github.com/Lakshya0104/Tantrox)** · `TypeScript`
+- **[Iran–Israel Vectorization](https://github.com/Lakshya0104/iran-israel-vectorization)** · `NLP` · BoW vs TF-IDF vs Word2Vec vs BERT on a self-collected tweet dataset
+- **[Quantique](https://github.com/Lakshya0104/Quantique)** · **[Auralis](https://github.com/Lakshya0104/Auralis-)** · **[VOID-NAV](https://github.com/Lakshya0104/VOID-NAV)** · **[Kerberos](https://github.com/Lakshya0104/Project_Kerberos)**
 
 </td>
 </tr>
 </table>
 
-## 🚀 Featured Work
+<br/>
 
-<table>
-<tr>
-<td width="33%" valign="top">
+<img src="./assets/wins.svg" width="100%"/>
 
-#### 🌌 Zero Gravity (0G)
-<sub>`Rust` `Tauri` `React` `libp2p`</sub>
+| RANK | EVENT | SIGNAL |
+|:--:|:--|:--|
+| `#01` | **Terminal Verse Ideathon**, DELTA Techfest | Winner |
+| `#02` | **System Siege 24h Hackathon**, GeeksforGeeks × Amrita | out of 300+ participants |
+| `#02` | **Amrita Cyber Nation Ideathon** (ACN 2025) | Runner-up |
+| `#03` | **MSTC Blockchain × Newrro Hackathon**, BMSCE Bangalore | 103 teams · cash prize · internship offer |
+| `TOP 8` | **CMR National Project Competition**, Hyderabad | out of 160 teams nationwide |
+| `SIH` | **Smart India Hackathon 2026** | Official nominee · top 50 college-wide |
 
-Peer-to-peer collaborative coding with **no central server**. Each developer brings their own AI model, a semantic changelog keeps every model aware of teammates' edits, and conflicting writes are re-evaluated automatically.
+<br/>
 
-</td>
-<td width="33%" valign="top">
-
-#### 🎟️ [SeatRelay](https://github.com/Lakshya0104/SeatRelay)
-<sub>`TypeScript` `Node` `SQLite` `Docker` `AWS`</sub>
-
-Face-value bus-ticket resale through the operator's own reissue flow. Uses **guarded conditional writes** so exactly one buyer wins, a transfer **state machine**, and an escrow engine for atomic T+0 settlement. Runs on EC2 + CloudFront, defined in CloudFormation.
-
-</td>
-<td width="33%" valign="top">
-
-#### 💧 [Neeru AI](https://github.com/Lakshya0104/NeeruAI)
-<sub>`Three.js` `Physics sim` `Research`</sub>
-
-Closed-loop water and heat recovery for data centres, reusing **40–52 °C** server heat to recover **92.5%** of cooling-tower blowdown. Includes a live **3D digital twin** and a hash-chained water-quality ledger. Faculty-mentored research.
-
-</td>
-</tr>
-</table>
+<img src="./assets/stack.svg" width="100%"/>
 
 <p align="center">
-  <a href="https://github.com/Lakshya0104/ForenSight"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Lakshya0104&repo=ForenSight&theme=radical&hide_border=true&bg_color=0d1117"/></a>
-  <a href="https://github.com/Lakshya0104/CampusAI"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Lakshya0104&repo=CampusAI&theme=radical&hide_border=true&bg_color=0d1117"/></a>
-  <a href="https://github.com/Lakshya0104/Tantrox"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Lakshya0104&repo=Tantrox&theme=radical&hide_border=true&bg_color=0d1117"/></a>
-  <a href="https://github.com/Lakshya0104/iran-israel-vectorization"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Lakshya0104&repo=iran-israel-vectorization&theme=radical&hide_border=true&bg_color=0d1117"/></a>
-</p>
-
-## 🧰 Tech Stack
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=c,cpp,java,python,rust,ts,js,html,css,tailwind&theme=dark"/><br/>
-  <img src="https://skillicons.dev/icons?i=react,nodejs,express,threejs,tauri,sqlite,docker,aws,azure,linux,git,github&theme=dark"/>
+  <img src="https://skillicons.dev/icons?i=c,cpp,java,python,rust,ts,js,html,css,tailwind,react,nodejs&theme=dark&perline=12"/><br/>
+  <img src="https://skillicons.dev/icons?i=express,threejs,tauri,sqlite,docker,aws,azure,linux,bash,git,github,vscode&theme=dark&perline=12"/>
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/libp2p-470886?style=flat-square&logo=libp2p&logoColor=white"/>
-  <img src="https://img.shields.io/badge/CloudFormation-FF4F8B?style=flat-square&logo=amazonaws&logoColor=white"/>
-  <img src="https://img.shields.io/badge/MCP-111827?style=flat-square&logo=anthropic&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Google_ADK-4285F4?style=flat-square&logo=google&logoColor=white"/>
-  <img src="https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white"/>
-  <img src="https://img.shields.io/badge/TCP%2FIP_·_VLANs-0f172a?style=flat-square&logo=cisco&logoColor=white"/>
-  <img src="https://img.shields.io/badge/System_Design-0f172a?style=flat-square&logo=databricks&logoColor=white"/>
+  <img src="https://img.shields.io/badge/libp2p-0d0221?style=flat-square&logo=libp2p&logoColor=ff2bd6"/>
+  <img src="https://img.shields.io/badge/CloudFormation-0d0221?style=flat-square&logo=amazonaws&logoColor=00f0ff"/>
+  <img src="https://img.shields.io/badge/MCP-0d0221?style=flat-square&logo=anthropic&logoColor=b026ff"/>
+  <img src="https://img.shields.io/badge/Google_ADK-0d0221?style=flat-square&logo=google&logoColor=00f0ff"/>
+  <img src="https://img.shields.io/badge/n8n-0d0221?style=flat-square&logo=n8n&logoColor=ff2bd6"/>
+  <img src="https://img.shields.io/badge/TCP%2FIP_·_VLANs-0d0221?style=flat-square&logo=cisco&logoColor=b026ff"/>
+  <img src="https://img.shields.io/badge/System_Design-0d0221?style=flat-square&logo=databricks&logoColor=00f0ff"/>
 </p>
 
-## 📊 GitHub Analytics
+<br/>
+
+<img src="./assets/stats.svg" width="100%"/>
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Lakshya0104&show_icons=true&theme=radical&hide_border=true&bg_color=0d1117&count_private=true&include_all_commits=true"/>
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Lakshya0104&layout=compact&theme=radical&hide_border=true&bg_color=0d1117"/>
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Lakshya0104&show_icons=true&hide_border=true&count_private=true&include_all_commits=true&bg_color=0d0221&title_color=ff2bd6&text_color=e9d5ff&icon_color=00f0ff"/>
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Lakshya0104&layout=compact&hide_border=true&bg_color=0d0221&title_color=ff2bd6&text_color=e9d5ff"/>
 </p>
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=Lakshya0104&theme=radical&hide_border=true&background=0d1117"/>
+  <img src="https://streak-stats.demolab.com?user=Lakshya0104&hide_border=true&background=0d0221&ring=ff2bd6&fire=00f0ff&currStreakLabel=00f0ff&sideLabels=ff2bd6&dates=b026ff&currStreakNum=e9d5ff&sideNums=e9d5ff&stroke=b026ff"/>
 </p>
 <p align="center">
-  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=Lakshya0104&bg_color=0d1117&color=a78bfa&line=7c3aed&point=f472b6&area=true&hide_border=true"/>
+  <img width="96%" src="https://github-readme-activity-graph.vercel.app/graph?username=Lakshya0104&bg_color=0d0221&color=00f0ff&line=ff2bd6&point=00f0ff&area=true&area_color=b026ff&hide_border=true&title_color=ff2bd6"/>
 </p>
 
-<p align="center"><i>"Lead the team, own the stack, ship the demo." · Team VOID</i></p>
+<br/>
+
+<img src="./assets/connect.svg" width="100%"/>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:24243e,50:302b63,100:0f0c29&height=110&section=footer" width="100%"/>
+  <code>&gt; status: accepting connections from recruiters, researchers and fellow builders</code>
 </p>
+<p align="center">
+  <a href="https://www.linkedin.com/in/lakshya-sasikumar-7bb659342/"><img src="https://img.shields.io/badge/CONNECT_ON_LINKEDIN-ff2bd6?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+  <a href="mailto:lakshyasasikumar06@gmail.com"><img src="https://img.shields.io/badge/SEND_TRANSMISSION-00f0ff?style=for-the-badge&logo=gmail&logoColor=0d0221"/></a>
+</p>
+
+<p align="center"><sub><code>// END OF TRANSMISSION · LAKSHYA0104 · TEAM VOID</code></sub></p>

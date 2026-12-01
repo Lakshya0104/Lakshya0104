@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="64" viewBox="0 0 1200 64">
+<defs><linearGradient id="n" x1="0" x2="1"><stop offset="0" stop-color="#ff2bd6"/><stop offset=".5" stop-color="#b026ff"/><stop offset="1" stop-color="#00f0ff" stop-opacity="0"/></linearGradient>
+<filter id="g"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<style>.c{animation:b 1s infinite steps(1)}@keyframes b{50%{opacity:0}}</style></defs>
+<path d="M0 8h14l10 10v38H0z" fill="#ff2bd6" filter="url(#g)"/>
+<text x="40" y="42" font-family="Consolas,'Courier New',monospace" font-size="26" font-weight="700" letter-spacing="4" fill="#00f0ff" filter="url(#g)">&gt; ./DEPLOYED_SYSTEMS<tspan fill="#ff2bd6" class="c">_</tspan></text>
+<text x="1196" y="24" text-anchor="end" font-family="Consolas,monospace" font-size="13" letter-spacing="3" fill="#b026ff">0x02 // BUILD LOG</text>
+<rect x="40" y="54" width="1160" height="2" fill="url(#n)"/>
+</svg>
